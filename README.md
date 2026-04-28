@@ -34,7 +34,7 @@ A clean, responsive e-commerce app built with Flutter and Provider. Browse sneak
 
 | Home & Filter | Product Detail | Cart | Delete Confirmation |
 |--------------|----------------|------|---------------------|
-| ![Home](assets/images/home_screen.png) | ![Added to Cart](assets/images/added_to_cart.png) | ![Cart](assets/images/cart_page.png) | ![Delete](assets/images/delete.png) |
+| ![Home](assets/images/home_screen.png) | ![Cart](assets/images/cart_page.png) | ![Added to Cart](assets/images/added_to_cart.png) |  ![Delete](assets/images/delete.png) |
 
 ---
 
